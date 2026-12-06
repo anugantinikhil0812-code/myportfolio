@@ -7,12 +7,12 @@
   "philosophy": "I like building things end to end, then tightening them: clear APIs, honest schemas, and interfaces that stay readable.",
   "focus": "Full-stack projects with Java 21, Spring Boot and React, and preparing for 2027 internships.",
   "education": "B.Tech CSE (AI & ML), Semester 3.2",
-  "email": "nikhil.anuganti@example.com",
-  "resume": "",
+  "email": "anugantinikhil0812@gmail.com",
+  "resume": "/resume.pdf?v=1796558059008",
   "socials": {
     "github": "https://github.com/anugantinikhil0812-code",
-    "linkedin": "https://linkedin.com",
-    "x": "https://x.com"
+    "linkedin": "www.linkedin.com/in/anuganti-nikhil-1381212a3",
+    "Instagram": "https://www.instagram.com/anuganti_nikhil/"
   },
   "stack": [
     {
@@ -126,7 +126,9 @@
         "TiDB Cloud"
       ],
       "github": "https://github.com/anugantinikhil0812-code",
-      "images": []
+      "images": [
+        "/uploads/mxbrvzxl-78f86c.jpg"
+      ]
     }
   ],
   "theme": {
@@ -145,7 +147,7 @@
     "stack": true,
     "more": true
   },
-  "photo": "",
+  "photo": "/photo.jpg?v=1796558047254",
   "achievements": [],
   "tags": [
     "Java backend",
