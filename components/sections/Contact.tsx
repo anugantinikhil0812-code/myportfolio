@@ -31,7 +31,7 @@ export default function Contact() {
           <h2 className="d mt-3 text-[clamp(2.6rem,7vw,6rem)]">{P.openToWork ? <>Open to <span className="text-(--node)">work.</span></> : <>Let&rsquo;s <span className="text-(--node)">connect.</span></>}</h2>
           <p className="mt-4 max-w-xl text-(--muted)">{P.availability}.</p>
           <ul className="mt-6 flex flex-wrap gap-2">{P.lookingFor.map(r => (<li key={r} className="tag">{r}</li>))}</ul>
-          <div className="mt-8 flex flex-wrap gap-3">{P.resume && <a href={P.resume} target="_blank" rel="noopener noreferrer" className="pill pill-p">Download resume</a>}<a href={P.socials.linkedin} target="_blank" rel="noopener noreferrer" className="pill">Connect on LinkedIn</a></div>
+          <div className="mt-8 flex flex-wrap gap-3">{P.resume && <a href={P.resume} target="_blank" rel="noopener noreferrer" className="pill pill-p">Download resume</a>}{P.socials.linkedin && <a href={P.socials.linkedin} target="_blank" rel="noopener noreferrer" className="pill">Connect on LinkedIn</a>}</div>
         </div>
         <div className="mt-16 grid gap-12 lg:grid-cols-[1fr_1.1fr]">
           <div>
