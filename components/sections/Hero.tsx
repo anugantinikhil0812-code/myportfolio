@@ -7,7 +7,8 @@ import T from '../ui/T'
 export default function Hero() {
   const [first, ...rest] = P.name.split(' '), last = rest.join(' '), ini = P.name.split(' ').map(w => w[0]).join(''), [i, setI] = useState(0)
   useEffect(() => { const t = setInterval(() => setI(v => (v + 1) % P.tags.length), 2400); return () => clearInterval(t) }, [])
-  const socials = [[Github, 'GitHub', P.socials.github], [Linkedin, 'LinkedIn', P.socials.linkedin], [Twitter, 'X', P.socials.x], [Mail, 'Email', 'mailto:' + P.email]] as const
+  const socials = [[Github, 'GitHub', P.socials.github], [Linkedin, 'LinkedIn', P.socials.linkedin], [Twitter, 'X', P.socials.x], [Mail, 'Email', P.email ? `mailto:${P.email}` : '']] as const
+  const socialLinks = socials.filter(([, , href]) => href)
   const facts = [['Studying', P.education], ['Building', P.projects[0]?.title.split(':')[0] ?? ''], ['Open to', P.lookingFor[0] ?? '']]
   return (
     <section id="home" className="grid min-h-screen md:grid-cols-[1.1fr_1fr]">
@@ -17,7 +18,7 @@ export default function Hero() {
         <h1 className="d text-[clamp(2.6rem,7vw,5.5rem)] uppercase">{first}<br /><span className="text-(--node)">{last}.</span></h1>
         <div className="card mt-8 grid max-w-xl gap-5 p-6 sm:grid-cols-3">{facts.map(([k, v]) => (<div key={k}><p className="eyebrow">{k}</p><p className="d mt-1 text-xl">{v}</p></div>))}</div>
         <div className="mt-8 flex flex-wrap gap-3"><a href="#projects" className="pill pill-p"><T k="viewProjects" /></a><ResumeButton /><a href="#contact" className="pill"><T k="hire" /></a></div>
-        <ul className="mt-8 flex gap-3">{socials.map(([Icon, l, u]) => (<li key={l}><a href={u} target={u.startsWith('mailto') ? undefined : '_blank'} rel="noopener noreferrer" aria-label={l} className="grid h-12 w-12 place-items-center rounded-full border border-(--line) hover:border-(--fg)"><Icon size={18} /></a></li>))}</ul>
+        {socialLinks.length > 0 && <ul className="mt-8 flex gap-3">{socialLinks.map(([Icon, label, href]) => (<li key={label}><a href={href} target={href.startsWith('mailto:') ? undefined : '_blank'} rel="noopener noreferrer" aria-label={label} className="grid h-12 w-12 place-items-center rounded-full border border-(--line) hover:border-(--fg)"><Icon size={18} /></a></li>))}</ul>}
       </div>
       <div className="relative grid min-h-[560px] place-items-center overflow-hidden bg-(--node) p-6 pt-28 text-black md:min-h-screen">
         <div className="absolute inset-0 opacity-20" aria-hidden style={{ backgroundImage: 'radial-gradient(#000 1.2px,transparent 1.2px)', backgroundSize: '18px 18px' }} />

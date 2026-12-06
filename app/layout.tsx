@@ -9,7 +9,7 @@ const te = Noto_Sans_Telugu({ subsets: ['telugu'], weight: ['400', '600'], varia
 const hi = Noto_Sans_Devanagari({ subsets: ['devanagari'], weight: ['400', '600'], variable: '--font-hi', preload: false })
 const jb = JetBrains_Mono({ subsets: ['latin'], weight: ['400', '500'], variable: '--font-jb' })
 const site = process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'
-const ld = JSON.stringify({ '@context': 'https://schema.org', '@type': 'Person', name: P.name, jobTitle: P.role, email: P.email, address: P.location, url: site, sameAs: Object.values(P.socials) }).replace(/</g, '\\u003c')
+const ld = JSON.stringify({ '@context': 'https://schema.org', '@type': 'Person', name: P.name, jobTitle: P.role, email: P.email, address: P.location, url: site, sameAs: Object.values(P.socials).filter(Boolean) }).replace(/</g, '\\u003c')
 export const metadata: Metadata = { metadataBase: new URL(site), title: `${P.name} | ${P.role}`, description: P.bio, openGraph: { title: P.name, description: P.bio } }
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
