@@ -130,11 +130,11 @@
     }
   ],
   "theme": {
-    "name": "Charcoal & Pearl",
-    "bg": "#202833",
-    "fg": "#EAE0C8",
-    "accent": "#D4A857",
-    "panel": "#2E3A4C"
+    "name": "Forest & Cream",
+    "bg": "#14231D",
+    "fg": "#EFE9D8",
+    "accent": "#D1A24C",
+    "panel": "#1F4A3A"
   },
   "sections": {
     "about": true,
