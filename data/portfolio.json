@@ -1,0 +1,220 @@
+{
+  "name": "Anuganti Nikhil",
+  "role": "Java Backend & Full-Stack Developer • B.Tech CSE (AI & ML)",
+  "location": "Hyderabad, India",
+  "availability": "Open to 2027 backend & SWE internships",
+  "bio": "I build full-stack and cloud applications end to end: REST APIs, relational schemas, and responsive React interfaces. Java 21, Spring Boot and PostgreSQL are my core stack.",
+  "philosophy": "I like building things end to end, then tightening them: clear APIs, honest schemas, and interfaces that stay readable.",
+  "focus": "Full-stack projects with Java 21, Spring Boot and React, and preparing for 2027 internships.",
+  "education": "B.Tech CSE (AI & ML), Semester 3.2",
+  "email": "nikhil.anuganti@example.com",
+  "resume": "",
+  "socials": {
+    "github": "https://github.com/anugantinikhil0812-code",
+    "linkedin": "https://linkedin.com",
+    "x": "https://x.com"
+  },
+  "stack": [
+    {
+      "name": "Backend",
+      "items": [
+        "Java 21",
+        "Spring Boot 3.x",
+        "Spring Data JPA",
+        "Python",
+        "Flask",
+        "REST API design"
+      ]
+    },
+    {
+      "name": "Frontend",
+      "items": [
+        "React.js",
+        "TypeScript",
+        "Tailwind CSS"
+      ]
+    },
+    {
+      "name": "Data & Cloud",
+      "items": [
+        "PostgreSQL",
+        "TiDB Cloud",
+        "Render",
+        "Ngrok"
+      ]
+    },
+    {
+      "name": "AI & Web APIs",
+      "items": [
+        "Speech-to-Text APIs",
+        "Geolocation API"
+      ]
+    }
+  ],
+  "experience": [],
+  "projects": [
+    {
+      "slug": "jbrec-x1",
+      "title": "JBREC-X1: Event Management & Dynamic HUD System",
+      "hook": "Real-time, multi-device event management with live ticket scanning and validation.",
+      "category": "Full-Stack",
+      "stack": [
+        "Java 21",
+        "Spring Boot 3.x",
+        "Spring Data JPA",
+        "PostgreSQL",
+        "React.js",
+        "TypeScript"
+      ],
+      "impact": "Mobile scanners tested over an Ngrok HTTPS tunnel at zero cost",
+      "problem": "Events need ticket validation that stays correct when many devices act at the same time.",
+      "challenges": [
+        {
+          "t": "Many devices, one source of truth",
+          "s": "Spring Boot REST endpoints with role-based state management and request payload validation."
+        },
+        {
+          "t": "Traceability",
+          "s": "A relational schema in Spring Data JPA persists registrations and audit logs."
+        },
+        {
+          "t": "Testing on real phones",
+          "s": "Local services were exposed to mobile scanners through an Ngrok HTTPS tunnel."
+        }
+      ],
+      "flow": [
+        "React + TypeScript UI",
+        "Ngrok HTTPS tunnel",
+        "Spring Boot REST API",
+        "Spring Data JPA",
+        "PostgreSQL"
+      ],
+      "github": "https://github.com/anugantinikhil0812-code",
+      "images": []
+    },
+    {
+      "slug": "agrodirect",
+      "title": "AgroDirect: Farm-to-Fork Marketplace",
+      "hook": "A marketplace backend connecting farmers directly with consumers, with voice navigation in Telugu and Hindi.",
+      "category": "Full-Stack",
+      "stack": [
+        "Python",
+        "Flask",
+        "TiDB Cloud",
+        "Render",
+        "Web APIs"
+      ],
+      "impact": "Lower cloud storage costs after moving assets to URL-based storage",
+      "problem": "Farmers needed a direct channel to consumers, in their own language, on a free-tier host.",
+      "challenges": [
+        {
+          "t": "Ephemeral filesystem",
+          "s": "Render wipes local files, so assets moved to URL-based storage, which also cut storage costs."
+        },
+        {
+          "t": "Local languages",
+          "s": "Speech-to-Text APIs with Telugu and Hindi localization enable voice-driven navigation."
+        },
+        {
+          "t": "Regional logistics",
+          "s": "The browser Geolocation API captures coordinates for delivery planning."
+        }
+      ],
+      "flow": [
+        "Browser: voice + geolocation",
+        "Flask API on Render",
+        "TiDB Cloud"
+      ],
+      "github": "https://github.com/anugantinikhil0812-code",
+      "images": []
+    }
+  ],
+  "theme": {
+    "name": "Charcoal & Pearl",
+    "bg": "#202833",
+    "fg": "#EAE0C8",
+    "accent": "#D4A857",
+    "panel": "#2E3A4C"
+  },
+  "sections": {
+    "about": true,
+    "projects": true,
+    "timeline": true,
+    "terminal": false,
+    "contact": true,
+    "stack": true,
+    "more": true
+  },
+  "photo": "",
+  "achievements": [],
+  "tags": [
+    "Java backend",
+    "Full-stack",
+    "Builder"
+  ],
+  "headline": [
+    "Build it end to end.",
+    "Then make it better."
+  ],
+  "highlights": [
+    {
+      "label": "Studying",
+      "title": "B.Tech CSE (AI & ML)"
+    },
+    {
+      "label": "Building",
+      "title": "JBREC-X1"
+    },
+    {
+      "label": "Building",
+      "title": "AgroDirect"
+    },
+    {
+      "label": "Based in",
+      "title": "Hyderabad"
+    }
+  ],
+  "stats": [
+    {
+      "value": "2",
+      "label": "Full-stack projects"
+    },
+    {
+      "value": "Java 21",
+      "label": "Core language"
+    },
+    {
+      "value": "3.2",
+      "label": "B.Tech semester"
+    }
+  ],
+  "lookingFor": [
+    "Java backend roles",
+    "Full-stack roles",
+    "2027 internships"
+  ],
+  "events": [],
+  "articles": [],
+  "testimonials": [],
+  "contactInfo": {
+    "phone": "",
+    "whatsapp": "",
+    "telegram": "",
+    "discord": "",
+    "instagram": "",
+    "youtube": "",
+    "leetcode": "",
+    "website": "",
+    "booking": "",
+    "address": ""
+  },
+  "contactReasons": [
+    "Job or internship",
+    "Freelance project",
+    "Collaboration",
+    "Mentoring or advice",
+    "Other"
+  ],
+  "posts": [],
+  "openToWork": true
+}
