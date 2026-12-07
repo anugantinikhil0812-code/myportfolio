@@ -132,11 +132,11 @@
     }
   ],
   "theme": {
-    "name": "Forest & Cream",
-    "bg": "#14231D",
-    "fg": "#EFE9D8",
-    "accent": "#D1A24C",
-    "panel": "#1F4A3A"
+    "name": "Burgundy & Rose Gold",
+    "bg": "#2A0F17",
+    "fg": "#F2E4DC",
+    "accent": "#D99A86",
+    "panel": "#5A1A2B"
   },
   "sections": {
     "about": true,
