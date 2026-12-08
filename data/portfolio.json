@@ -132,11 +132,11 @@
     }
   ],
   "theme": {
-    "name": "Midnight & Champagne",
-    "bg": "#0F1626",
-    "fg": "#EFE6D2",
-    "accent": "#C8A96A",
-    "panel": "#1F2D4D"
+    "name": "Forest & Cream",
+    "bg": "#14231D",
+    "fg": "#EFE9D8",
+    "accent": "#D1A24C",
+    "panel": "#1F4A3A"
   },
   "sections": {
     "about": true,
